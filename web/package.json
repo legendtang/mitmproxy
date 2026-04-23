@@ -19,7 +19,7 @@
     "flux": "",
     "jquery": "",
     "lodash": "",
-    "react": "^0.13.1",
+    "react": "^19.2.5",
     "react-router": "^0.13.2"
   },
   "devDependencies": {
